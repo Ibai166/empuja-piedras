@@ -32,9 +32,8 @@ public class Nivel {
         for (int i = 0; i < nivelActual.length(); i++) {
             char c = nivelActual.charAt(i);
 
-            if (c == 'J'){
-                this.personaje = new Personaje(fila, columna);
-                break;
+            if (c == Const.JUGADOR.charAt(0)){
+                return new Personaje(fila, columna);
             } else if (c == '\n'){
                 fila++;
                 columna = 0;
